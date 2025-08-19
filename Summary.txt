@@ -1,0 +1,17 @@
+--- Analysis Results ---
+==================================================
+Total Words                    : 42
+Characters (with spaces)       : 354
+Characters (without spaces)    : 300
+Total Lines                    : 1
+Total Paragraphs               : 1
+Most Frequent Words            : ('beneath', 1), ('whispering', 1), ('pines', 1), ('small', 1), ('brook', 1), ('meandered', 1), ('through', 1), ('meadow', 1), ('carrying', 1), ('secrets', 1)
+Average Words per Sentence     : 10.5
+Average Characters per Word    : 7.14
+Unique Words                   : 42
+Vocabulary Size                : 42
+Longest Word                   : whispering
+Shortest Word                  : at
+Hapax Legomena                 : beneath, whispering, pines, small, brook, meandered, through, meadow, carrying, secrets
+Estimated Reading Time         : 0.21
+==================================================
